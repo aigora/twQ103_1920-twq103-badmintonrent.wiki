@@ -1,4 +1,5 @@
 Welcome to the twQ103_1920-twq103-badmintonrent wiki!
+
 •	Objetivos iniciales y contenido del trabajo: 
 
 	El objetivo principal es el de crear un programa para que cualquier vecino de una comunidad (previa identificación) pueda reservar las pistas de Badminton de su comunidad.
