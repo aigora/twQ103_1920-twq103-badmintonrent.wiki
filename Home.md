@@ -32,8 +32,6 @@ Welcome to the twQ103_1920-twq103-badmintonrent wiki!
 
 1.	Fichero Pistas: Este fichero está hecho para ver la disponibilidad de las dos pistas en cada una de las horas a lo largo del día. 
 2.	Fichero Vecinos: Este fichero está hecho para saber que pisos con su letra y con su número hay en la comunidad. Este fichero se relacionará con el anterior para que cuando se quiera reservar una pista, se sepa de que vecino se trata.
-![](https://github.com/aigora/twQ103_1920-twq103-badmintonrent/blob/master/WhatsApp%20Image%202020-05-22%20at%2018.46.51%20(1).jpeg)
-
 
 •	Funcionalidades Implementadas diferentes o secundarias a las opciones principales que te da el menú:
 
