@@ -13,7 +13,7 @@ Welcome to the twQ103_1920-twq103-badmintonrent wiki!
 	Recaudar fondos para la comunidad a través de fomentar el deporte.
 
 
-•	Guía de Utilización del programa:
+•	Guía Tutorial de Utilización del programa:
 
 
 	Lo primero al acceder al programa, nos mostrará diferentes opciones que podemos elegir en función de nuestras necesidades:
@@ -32,3 +32,16 @@ Welcome to the twQ103_1920-twq103-badmintonrent wiki!
 
 1.	Fichero Pistas: Este fichero está hecho para ver la disponibilidad de las dos pistas en cada una de las horas a lo largo del día. 
 2.	Fichero Vecinos: Este fichero está hecho para saber que pisos con su letra y con su número hay en la comunidad. Este fichero se relacionará con el anterior para que cuando se quiera reservar una pista, se sepa de que vecino se trata.
+	Hemos creado una función para que si metes una hora fuera del horario de 9:00-20:00 (Es hasta las 21:00, pero solo cuenta la hora de inicio), te salga un mensaje como que no es correcta esa hora y que la debes de introducir de nuevo.  (Insertar Imagen)
+
+	También hemos implementado el que debas identificarte para que así se sepa de quien es la reserva antes de hacerla. (Inserte Imagen)
+
+	Si queremos reservar una pista y resulta que ya está reservada, el programa nos dirá que no está disponible y NOS PEDRIRÁ OTRA HORA (NO SE SI ES ASI, HAY QUE COMPROBAR, Insertar imagen)
+
+	En cuanto al cambio de reserva hemos creado una función que te permite, saber si la reserva que quieres cambiar, la habías reservado previamente o no, en caso negativo, no te dejará cambiarla, solo si la has reservado antes te dejará cambiarla. (Insertar Imagen)
+
+	También referido al cambio de reserva creamos una variable “boolean” para ejecutar un while hasta obtener una identificación de vecino válida.
+
+	Podemos identificar si el piso de un vecino introducido se corresponde o no con los pisos que hay en nuestra comunidad. En concreto nuestra comunidad tiene 4 plantas y 3 tipos de letra: A, B y C. Si introdujésemos cuando nos pidan la identificación, que somos del piso 5C o 2D te diría el programa que ese vecino no existe. (Insertar Imagen)
+
+	Cuando nos pidan que pista queremos escoger, entre 1 y 2, cualquier cosa que escribamos diferente a esos dos números, no será correcta y deberá ponerse de nuevo. (Insertar Imagen)
