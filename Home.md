@@ -1,0 +1,25 @@
+Welcome to the twQ103_1920-twq103-badmintonrent wiki!
+•	Objetivos iniciales y contenido del trabajo: 
+
+	El objetivo principal es el de crear un programa para que cualquier vecino de una comunidad (previa identificación) pueda reservar las pistas de Badminton de su comunidad.
+	Poder cambiar la reserva en caso de no poder ir.
+	Visualizar que pistas están disponibles y cuales no antes de saber cuál reservar.
+	Poder saber que pista tiene reservada cualquiera de tus vecinos.
+	Recaudar fondos para la comunidad a través de fomentar el deporte.
+
+•	Guía de Utilización del programa:
+
+	Lo primero al acceder al programa, nos mostrará diferentes opciones que podemos elegir en función de nuestras necesidades:
+1.	Reservar Pista: Con esta función podremos reservar una pista de cualquiera de las que está disponible, previamente debemos de introducir el piso en el que residimos para que se sepa de quién es la reserva
+2.	Ver Planificación: En esta opción se podrá ver los horarios de las dos pistas que hay y cuales de esos horarios están disponibles para ser reservados y cuáles no.
+3.	Cambiar Reserva: En esta opción se podrá cambiar una pista que ya tengamos reservado por otra. (También te debes de identificar antes)
+4.	Ver Reservas: En esta opción te salen todos los vecinos y sus respectivas reservas tanto en pista 1 como en pista 2.
+5.	Saldo cuenta de bádminton: Podemos acceder al bote de dinero que va aumentando cada vez que se reserva una pista con dos euros más.
+6.	Info: Nos mostrará diferente información sobre la aplicación y reservas, además de las nuevas normativas referentes al COVID-19.
+7.	Salir: Nos permite salir de la aplicación.
+
+•	Ficheros Utilizados:
+	Hemos utilizado dentro del programa dos ficheros:
+1.	Fichero Pistas: Este fichero está hecho para ver la disponibilidad de las dos pistas en cada hora a lo largo del día.
+2.	Fichero Vecinos: Este fichero está hecho para ver que las pistas que tienen cogidas los diferentes vecinos.
+
