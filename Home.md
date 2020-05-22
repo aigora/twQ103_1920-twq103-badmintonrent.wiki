@@ -38,16 +38,26 @@ Welcome to the twQ103_1920-twq103-badmintonrent wiki!
 
 	Hemos creado una función para que si metes una hora fuera del horario de 9:00-20:00 (Es hasta las 21:00, pero solo cuenta la hora de inicio), te salga un mensaje como que no es correcta esa hora y que la debes de introducir de nuevo.  
 
+![](https://github.com/aigora/twQ103_1920-twq103-badmintonrent/blob/master/PistaHoraIncorrecta.jpeg)
+
+
 	También hemos implementado el que debas identificarte para que así se sepa de quien es la reserva antes de hacerla. 
 
 	Si queremos reservar una pista y resulta que ya está reservada, el programa nos dirá que no está disponible y nos lleva al menú de nuevo 
 
+![](https://github.com/aigora/twQ103_1920-twq103-badmintonrent/blob/master/PistaNoDisponible.jpeg)
+
 	En cuanto al cambio de reserva hemos creado una función que te permite, saber si la reserva que quieres cambiar, la habías reservado previamente o no, en caso negativo, no te dejará cambiarla, solo si la has reservado antes te dejará cambiarla. 
+
+![](https://github.com/aigora/twQ103_1920-twq103-badmintonrent/blob/master/ReservaCompletada.jpeg)
 
 	Podemos identificar si el piso de un vecino introducido se corresponde o no con los pisos que hay en nuestra comunidad. En concreto nuestra comunidad tiene 4 plantas y 3 tipos de letra: A, B y C. Si introdujésemos cuando nos pidan la identificación, que somos del piso 5C o 2D te diría el programa que ese vecino no existe. 
 
+![](https://github.com/aigora/twQ103_1920-twq103-badmintonrent/blob/master/VecinoErroneo.jpeg)
+
 	Cuando nos pidan que pista queremos escoger, entre 1 y 2, cualquier cosa que escribamos diferente a esos dos números, no será correcta y deberá ponerse de nuevo. 
 
+![](https://github.com/aigora/twQ103_1920-twq103-badmintonrent/blob/master/NumeroDePistaIncorrecto.jpeg)
 
 
 Para ver conceptos mas concretos sobre el programa tenemos dentro del código comentarios específicos sobre cada una de las cosas que vamos haciendo.
