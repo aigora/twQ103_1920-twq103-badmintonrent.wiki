@@ -3,12 +3,18 @@ Welcome to the twQ103_1920-twq103-badmintonrent wiki!
 •	Objetivos iniciales y contenido del trabajo: 
 
 	El objetivo principal es el de crear un programa para que cualquier vecino de una comunidad (previa identificación) pueda reservar las pistas de Badminton de su comunidad.
+
 	Poder cambiar la reserva en caso de no poder ir.
+
 	Visualizar que pistas están disponibles y cuales no antes de saber cuál reservar.
+
 	Poder saber que pista tiene reservada cualquiera de tus vecinos.
+
 	Recaudar fondos para la comunidad a través de fomentar el deporte.
 
+
 •	Guía de Utilización del programa:
+
 
 	Lo primero al acceder al programa, nos mostrará diferentes opciones que podemos elegir en función de nuestras necesidades:
 1.	Reservar Pista: Con esta función podremos reservar una pista de cualquiera de las que está disponible, previamente debemos de introducir el piso en el que residimos para que se sepa de quién es la reserva
