@@ -32,6 +32,7 @@ Welcome to the twQ103_1920-twq103-badmintonrent wiki!
 
 1.	Fichero Pistas: Este fichero está hecho para ver la disponibilidad de las dos pistas en cada una de las horas a lo largo del día. 
 2.	Fichero Vecinos: Este fichero está hecho para saber que pisos con su letra y con su número hay en la comunidad. Este fichero se relacionará con el anterior para que cuando se quiera reservar una pista, se sepa de que vecino se trata.
+
 	Hemos creado una función para que si metes una hora fuera del horario de 9:00-20:00 (Es hasta las 21:00, pero solo cuenta la hora de inicio), te salga un mensaje como que no es correcta esa hora y que la debes de introducir de nuevo.  
 
 	También hemos implementado el que debas identificarte para que así se sepa de quien es la reserva antes de hacerla. 
